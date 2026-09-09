@@ -63,6 +63,12 @@ services, and quality assurance groups, with the hospital administrator acting a
 | Critical errors | ≤1 in the first month post-deployment |
 | Training effectiveness | 95% of staff usable after one training session |
 
+<img src="assets/risk-register.png" width="760" alt="Risk register: user resistance, data security breach, system downtime, integration issues, inadequate testing">
+
+## Risk register
+
+Five key risks were tracked with mitigation strategies:
+
 ## Other management plans covered
 
 The full document also details a **Change Management Plan** (formal Change Request → impact assessment
@@ -70,7 +76,7 @@ The full document also details a **Change Management Plan** (formal Change Reque
 communications matrix, meeting cadence), a **Cost Management Plan** (weekly tracking, 10% variance
 threshold triggers sponsor review), a **Procurement Management Plan** (vendor selection for software,
 telecom integration, cloud storage, and security), a **Scope Management Plan**, a **Schedule Management
-Plan** (key milestones from kickoff to go-live), a **Risk Management Plan** with a risk register, and a
+Plan** (key milestones from kickoff to go-live), a **Risk Management Plan**, and a
 **Staffing / Resource Calendar** breaking down hours per role per phase.
 
 See [`Project-Management-Plan.docx`](Project-Management-Plan.docx) for the complete plan.
